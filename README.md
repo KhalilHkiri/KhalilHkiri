@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Khalil
 
-<!--
-**KhalilHkiri/KhalilHkiri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Master's student in Informatics at TUM, majoring in Machine Learning. I build data pipelines, backends and LLM applications.
 
-Here are some ideas to get you started:
+**Currently:** automating production-data validation at BMW
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Selected projects**
+- **AI Study Assistant:** 7-service platform that turns lecture PDFs into flashcards with RAG. I owned the backend, authentication and API gateway. (Java, Spring Boot, Python, Docker)
+- **AI Career Prep Platform:** multi-agent interview simulator with feedback loops. (Python, Gemini API, SQL)
+
+**Tools:** Python, SQL, Java, Spring Boot, FastAPI, Docker, AWS, Terraform, GitHub Actions
+
+**Contact:** khkiri7@gmail.com
