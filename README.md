@@ -11,8 +11,8 @@ Master's student in Informatics at TUM, majoring in Machine Learning. I build da
 **Currently:** automating production-data validation at BMW
 
 **Selected projects**
-- **AI Study Assistant:** 7-service platform that turns lecture PDFs into flashcards with RAG. I owned the backend, authentication and API gateway. (Java, Spring Boot, Python, Docker)
-- **AI Career Prep Platform:** multi-agent interview simulator with feedback loops. (Python, Gemini API, SQL)
+- **[AI Study Assistant](https://github.com/AET-DevOps26/team-continuous-frustration):** 7-service platform that turns lecture PDFs into flashcards with RAG. I owned the backend, authentication and API gateway. (Java, Spring Boot, Python, Docker)
+- **[AI Career Prep Platform](https://github.com/KhalilHkiri/CreePA):** multi-agent interview simulator with feedback loops. (Python, Gemini API, SQL)
 
 **Tools:** Python, SQL, Java, Spring Boot, FastAPI, Docker, AWS, Terraform, GitHub Actions
 
