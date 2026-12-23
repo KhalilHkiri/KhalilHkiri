@@ -1,7 +1,7 @@
 {
   "login": "khalilhkiri",
   "name": "Khalil Hkiri",
-  "tagline": "Developer. Working on Revelios right now.",
+  "tagline": "ML Master's student at TUM, building backends and LLM apps.",
   "commit_names": ["khkir"],
   "projects": [
     {"repo": "AET-DevOps26/team-continuous-frustration", "description": "Repository for team Continuous Frustration", "color": "#b07219"},
