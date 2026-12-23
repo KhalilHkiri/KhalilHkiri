@@ -2,11 +2,11 @@
  "followers": 1,
  "repositories": 12,
  "stars": 0,
- "commits": 157,
+ "commits": 159,
  "pull_requests": 46,
  "current_streak": 2,
  "best_streak": 3,
- "year": 235,
+ "year": 237,
  "grid": [
   [
    2,
@@ -237,7 +237,7 @@
    0,
    0,
    2,
-   1,
+   2,
    -1,
    -1,
    -1
@@ -253,21 +253,21 @@
   },
   {
    "repo": "khalilhkiri/Revelios",
-   "description": "A project in progress.",
+   "description": "Voice virtual patient that helps medical students practise history taking. Built at hackaTUM 2026",
    "forks": 0,
    "language": "Python",
    "color": "#3572A5"
   }
  ],
  "recent_commits": [
+  "integrator: deploy web on Vercel, backend on Render",
+  "integrator: add Vercel multi-service deployment",
   "p4: use shared SVG logo on feedback and progress",
   "fix env in frontend",
   "p3: preserve supported communication grades during review",
   "p3: recover real grades after a rejected assessment request",
   "p2: make patient comfort easier to recover",
-  "p2: decouple patient behavior from comfort feedback",
-  "p3: update tests for the 70 percent practice fallback",
-  "p3: use a 70 percent default for unavailable practice scores"
+  "p2: decouple patient behavior from comfort feedback"
  ],
  "languages": [
   [
