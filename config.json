@@ -1,0 +1,10 @@
+{
+  "login": "khalilhkiri",
+  "name": "Khalil Hkiri",
+  "tagline": "Developer. Working on Revelios right now.",
+  "commit_names": ["khkir"],
+  "projects": [
+    {"repo": "AET-DevOps26/team-continuous-frustration", "description": "Repository for team Continuous Frustration", "color": "#b07219"},
+    {"repo": "khalilhkiri/Revelios", "description": "A project in progress.", "color": "#3572A5"}
+  ]
+}

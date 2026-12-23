@@ -1,0 +1,299 @@
+{
+ "followers": 2,
+ "repositories": 2,
+ "stars": 0,
+ "commits": 156,
+ "pull_requests": 43,
+ "current_streak": 1,
+ "best_streak": 3,
+ "year": 234,
+ "grid": [
+  [
+   1,
+   2,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   1,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1
+  ],
+  [
+   1,
+   2,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   3,
+   4,
+   1,
+   0,
+   1
+  ],
+  [
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ]
+ ],
+ "projects": [
+  {
+   "repo": "AET-DevOps26/team-continuous-frustration",
+   "description": "Repository for team Continuous Frustration",
+   "forks": 0,
+   "language": "Java",
+   "color": "#b07219"
+  },
+  {
+   "repo": "khalilhkiri/Revelios",
+   "description": "A project in progress.",
+   "forks": 0,
+   "language": "Python",
+   "color": "#3572A5"
+  }
+ ],
+ "recent_commits": [
+  "p4: use shared SVG logo on feedback and progress",
+  "fix env in frontend",
+  "p3: preserve supported communication grades during review",
+  "p3: recover real grades after a rejected assessment request",
+  "p2: make patient comfort easier to recover",
+  "p2: decouple patient behavior from comfort feedback",
+  "p3: update tests for the 70 percent practice fallback",
+  "p3: use a 70 percent default for unavailable practice scores"
+ ],
+ "languages": [
+  [
+   "Python",
+   "#3572A5"
+  ],
+  [
+   "TypeScript",
+   "#3178c6"
+  ],
+  [
+   "Java",
+   "#b07219"
+  ],
+  [
+   "HTML",
+   "#e34c26"
+  ],
+  [
+   "CSS",
+   "#663399"
+  ],
+  [
+   "HCL",
+   "#844FBA"
+  ]
+ ],
+ "avatar": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAIAAACR5s1WAAADy0lEQVR4Xs1YyY0cMQyUjfn7yzCUgb8dxoa2YXQYCoPfzcAgq0hKml5/DBgiYO9Mt86qYomaH/3qDaEqIq01/J+hqvPX9wYZY4xo7CMI/mBsfljHZrzYvLVtKmmi+7N52MeQGMYH01oFV1O7q+W11n4+j/Z/42Xb8xBb90LEP8aCfADeu7EPxo08h+w1cd+MgdZ6c5UYH1hTiYIEjWAaq+c/n9W7vPOY0bs1uK7LFjHG530fRMccKx3+TVWABcS2NN8fCThwQL1tjIe/IjJ8KBkGpurACKcIs2JOpMq2lMSbYSBCS/6RW6aoNuTUNm97H7chAdRMmCITxDMb9mIBv9ClXrmI1drsIdQnvWMDBnsEEpCKN4VaEhxDx2YPD17hG+piETCWnVu2OwCJ3XDMr66XQ3LfYb5qBuAuQKEimV/edcU3Avylt1wYMt8WxJK6ubmchaneI13GtkMu6gw6unRm635Ymq1iRzA4uEYkxCZiGiWsGv10qFo/MmUjXAK3TUs1EzpOmL6LOg3WpNpEs5wpKYjHWsERoPa7iLomgXE3AzVk/AB7nKIek5R7DACdOUIbmLTafSG3d+mXiE+ZNmHZ1Tk9WEGanCHMCfY9xM/+FolqB1MdTa1jm34ih/pYGfpuATqFygfj/v1hT77YgTNiEW+J4QH3vdMtoiGmMoLRObRgZdHkZv4Oth2p1NvXqrpfZ9HBQ+WhrLUwo8Sp2EVd3FmOA06384XKzfg963B4siXba/vypkbHTkakQDynudKQAuRhA5MQ6F+CoFBCrQz7tNX4IT4+2R4tDsuOLdZSwvXl56U3C2PhN7+jvNW3fqhCmIoiOwP9k7VjkEjDfKgkfB+T7jJP3ScAQNUTNH7IT/Mky+LDntckbt721YX515uivQSWUd9Bsa5LfkL+5Kw4EUynMTK85koi2Y9TH0MHojJuLgo8ZmPO8i4BLIynnCZya9xWWhmqWamgR50duQpiNZfaAd/HB6oUmFdccsIvUj1qd7u8A/lMyYsTQ9EEf2fQUdLFje8Nx7oCRkQZEcIMGjKJis9MhXi3u7M/PwOJ3Me046je3u59eMIDLbbp2b7tcLNUYmgq4pizTtqraYk/1YNOIZ+agETsxeR0AE9+V9dGTfviUNvuzqDDfnILo9gv0d/QEZVrXbq5f7tb20c45hxpDI/x8jU8l3cMq844C3BnEqUOYm6ZXIjVw9Md4j3OoOMZoDmiLEivxLUxcgQKjgOsSvO//Xy2RaXotxFcmQSQx06OqmSpQpryN8FNTEZcps1cFjGOoOMP/uP2zmaCRS4AAAAASUVORK5CYII="
+}
